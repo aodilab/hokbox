@@ -1,0 +1,21 @@
+# IDE & OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Local scratch, logs & caches
+scratch/
+temp/
+tmp/
+*.log
+.cache/
+__pycache__/
+
+# Local secrets & environment files
+.env
+.env.*
+*key*.json
+*credentials*.json
